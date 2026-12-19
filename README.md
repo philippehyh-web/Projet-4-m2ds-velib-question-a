@@ -22,7 +22,7 @@
 | :--- | :--- | :--- |
 | Notebook Google Colab | [Lien Colab](https://colab.research.google.com/drive/12y7-5q7Of0N3df9Ru0aQ0hkrp7kgVEFr) | Exploration, audit qualité, grille, features, découpage et étude d'arbre (jusqu'à la section 10.1) |
 | Dépôt GitHub | [Lien GitHub](https://github.com/philippehyh-web/Projet-4-m2ds-velib-question-a/tree/main) | Vitrine du projet, `README.md`, rapport et fichiers de configuration |
-| Rapport PDF | `reports/Rapport_Projet_Velib_question_A.pdf` | Rapport final complet (6 pages, tableaux 1–7) |
+| Rapport PDF | [Rapport_Projet_Velib_question_A.pdf](https://drive.google.com/file/d/1HXyvhd6oDNhpJL3cbM7Z4TC3c2UNWG9_/view) | Rapport final complet (6 pages, tableaux 1–7) |
 
 ---
 
