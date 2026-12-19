@@ -1,7 +1,8 @@
 # Projet 4 — Vélib' sous tension (Question A : « Départ impossible »)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/12y7-5q7Of0N3df9Ru0aQ0hkrp7kgVEFr)
+[![Lien code Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/12y7-5q7Of0N3df9Ru0aQ0hkrp7kgVEFr)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Projet--4--m2ds--velib--question--a-181717?logo=github)](https://github.com/philippehyh-web/Projet-4-m2ds-velib-question-a/tree/main)
+[![Rapport Porjet velib "Départ impossible"](https://drive.google.com/file/d/1HXyvhd6oDNhpJL3cbM7Z4TC3c2UNWG9_/view?usp=sharing)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Scikit-Learn](https://img.shields.io/badge/ML-scikit--learn%20%7C%20XGBoost-orange.svg)](https://scikit-learn.org/)
 
