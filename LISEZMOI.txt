@@ -1,0 +1,17 @@
+Vélib' sous tension — jeu de données figé du projet M2 Machine Learning
+
+Fichier   : velib-2026-10-08.csv.gz (CSV compressé gzip)
+md5       : 02ab1e3fdac10579e4ce93d1540a5dc7
+Contenu   : 329 680 lignes, une par station et par instantané
+Stations  : 80, tirées au sort (graine 2026) : 50 à Paris, 30 en banlieue
+Pas       : un instantané toutes les 15 minutes
+Période   : du 25 août 2026, 11 h 57 UTC, au 8 octobre 2026, 20 h 15 UTC
+Heures    : temps universel (UTC)
+
+Source    : Vélib' Métropole — disponibilité en temps réel, Paris Data
+            https://opendata.paris.fr/explore/dataset/velib-disponibilite-en-temps-reel/
+Licence   : Open Database License (ODbL)
+
+Vérification de l'empreinte :
+  macOS : md5 velib-2026-10-08.csv.gz
+  Linux : md5sum -c velib-2026-10-08.csv.gz.md5
