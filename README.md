@@ -10,6 +10,7 @@
 
 - **Dépôt GitHub :** [philippehyh-web/Projet-4-m2ds-velib-question-a](https://github.com/philippehyh-web/Projet-4-m2ds-velib-question-a/tree/main)
 - **Notebook Google Colab :** [Ouvrir dans Colab](https://colab.research.google.com/drive/12y7-5q7Of0N3df9Ru0aQ0hkrp7kgVEFr)
+- **Rapport Projet Vélib " Départ impossible "** [Ouvrir Google drive](https://drive.google.com/file/d/1HXyvhd6oDNhpJL3cbM7Z4TC3c2UNWG9_/view)
 - **Auteurs :** Philippe Huynh & Ziad Abahamou
 - **Cadre :** Master 2 Data Science, Université Paris-Saclay — Cours de Machine Learning (C. Ambroise, décembre 2026)
 
