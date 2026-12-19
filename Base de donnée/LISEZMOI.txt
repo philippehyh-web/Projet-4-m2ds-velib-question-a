@@ -1,5 +1,9 @@
 Vélib' sous tension — jeu de données figé du projet M2 Machine Learning
 
+Téléchargement des données : https://docs.ambroise.cloud/velib/velib-2026-10-08.csv.gz. Dans le même
+répertoire : l’empreinte (.md5) et une notice (LISEZMOI.txt).
+
+
 Fichier   : velib-2026-10-08.csv.gz (CSV compressé gzip)
 md5       : 02ab1e3fdac10579e4ce93d1540a5dc7
 Contenu   : 329 680 lignes, une par station et par instantané
