@@ -32,7 +32,7 @@ Avec **11,2 %** de pénuries à 30 minutes (12,7 % à Paris, 8,6 % en banlieue),
 
 - **Meilleur modèle sur le test :** **Forêt aléatoire** (**F1 = 0,767**, **PR-AUC = 0,839**), juste devant **XGBoost** (**F1 = 0,766**, **PR-AUC = 0,842**) et l'**Arbre profondeur 8** (**F1 = 0,764**).
 - **Gain sur la persistance :** la baseline persistance atteint **F1 = 0,747** ; la Forêt aléatoire gagne **~2 points de F1** (+0,020 en moyenne quotidienne sur 11 jours) et évite **438 pénuries manquées** en plus (8 209 VP vs 7 771 VP, pour 2 795 FP vs 2 635 FP).
-- **Modèles en retrait :** **k-PPV** (F1 = 0,700) et **Bayes naïf** (F1 = 0,680, rappel élevé à 0,821 mais 6 192 FP).
+- **Modèles en retrait : **Bayes naïf** (F1 = 0,680, rappel élevé à 0,821 mais 6 192 FP).
 - **Asymétrie métier :** la Forêt aléatoire détecte **98,5 %** des pénuries déjà en cours, mais **21,1 %** des nouvelles pénuries (2 631 cas sur le test).
 - **Retard de source :** la médiane entre mise à jour source et collecte est d'environ **62 minutes** (max ~20 h). Sans rafraîchissement récent (43 % des fenêtres test), la persistance (0,788) rejoint presque la Forêt (0,791).
 
