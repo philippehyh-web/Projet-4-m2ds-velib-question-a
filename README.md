@@ -18,7 +18,7 @@ Le projet exploite des instantanés relevés toutes les 15 minutes sur 80 statio
 | Notebook Google Colab | [Ouvrir dans Colab](https://colab.research.google.com/drive/12y7-5q7Of0N3df9Ru0aQ0hkrp7kgVEFr) | Pipeline complet : données, contrôles qualité, variables, modèles, évaluation, erreurs, limites (sections 1 à 13) |
 | Rapport PDF | [Ouvrir le rapport](https://drive.google.com/file/d/1HXyvhd6oDNhpJL3cbM7Z4TC3c2UNWG9_/view?usp=sharing) | Rapport final de 6 pages (tableaux 1–7, figures 1–5) |
 | Dépôt GitHub | [Projet-4-m2ds-velib-question-a](https://github.com/philippehyh-web/Projet-4-m2ds-velib-question-a) | README, notebook, environnement |
-
+| Pour télécharger les données vélib | [Donnée vélib]( https://docs.ambroise.cloud/velib/velib-2026-10-08.csv.gz) | Paris Data, Open Database License (ODbL)|
 ## La question
 
 | Choix | Définition |
